@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sourceCliVersion": "1.100.3",
+  "catalogVersion": "bb6ee4160cedd6c1c75bdc406b7c3c2fc642782cefe4f46c29c5a5289e55e648",
+  "generatedAt": "2026-12-26T14:52:12.338Z",
+  "modelsDevSha256": "f4102e1de9c17176dc2cfda493b30de20b2ea5e698c779cc7cee0a341a013728",
+  "modelsJsonSha256": "deb365d0fee574614d979e34abc49b2c445114139d49a20fc5ccb1abec56bf10",
+  "goModelCount": 70,
+  "modelsCount": 70,
+  "fileCapableModels": [
+    "meta/muse-ember",
+    "meta/muse-ember-1.1",
+    "meta/muse-ember-1.1:free",
+    "meta/muse-wonder-1.0"
+  ],
+  "clippedModalities": {
+    "meta/muse-ember": [
+      "file"
+    ],
+    "meta/muse-ember-1.1": [
+      "file"
+    ]
+  }
+}
